@@ -1,0 +1,53 @@
+{
+  "term": "Spring",
+  "year": "2010",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Engineering"
+    ],
+    [
+      "Mathematics"
+    ],
+    [
+      "Science"
+    ],
+    [
+      "Teaching and Education",
+      "Curriculum and Teaching"
+    ],
+    [
+      "Teaching and Education",
+      "Educational Technology"
+    ]
+  ],
+  "legacy_uid": "ced4eb02-eba6-f018-d821-74dca20fe0d3",
+  "instructors": {
+    "content": [
+      "d4d925c1-c4c8-1d6c-d859-f74e751d5f02"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "2a9faef9-1f23-65fd-82e8-0c93b9d37a8b",
+    "website": "res-bloss-blended-learning-open-source-science-or-math-studies-blossoms-spring-2010"
+  },
+  "course_title": "Blended Learning Open Source Science or Math Studies (BLOSSOMS)",
+  "hide_download": true,
+  "course_description": "BLOSSOMS stands for Blended Learning Science or Math Studies. It is a project sponsored by MIT LINC (Learning International Networks Consortium) a consortium of educators from around the world who are interested in using distance and e-Learning technologies to help their respective countries increase access to quality education for a larger percentage of the population.\n\n[BLOSSOMS Online](http://blossoms.mit.edu/)\n",
+  "department_numbers": [],
+  "extra_course_numbers": "",
+  "primary_course_number": "RES.BLOSS",
+  "course_image_thumbnail": {
+    "content": "60622c64-fedd-5c89-d80e-8a47dd543d95",
+    "website": "res-bloss-blended-learning-open-source-science-or-math-studies-blossoms-spring-2010"
+  },
+  "hide_download_original": true,
+  "learning_resource_types": [],
+  "site_uid": "4a8de1f7-ab05-4c72-a03f-a540763a497a",
+  "site_short_id": "res.bloss-spring-2010",
+  "site_url_path": "courses/res-bloss-blended-learning-open-source-science-or-math-studies-blossoms-spring-2010",
+  "title": "Course Metadata"
+}
